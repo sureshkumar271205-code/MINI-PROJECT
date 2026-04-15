@@ -1,0 +1,14 @@
+# Ignore large binaries, logs, and local distribution tools
+**/backend/local-*/
+**/jdk-*/
+**/apache-maven-*/
+**/target/
+*.log
+*.zip
+*.tar.gz
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.git/index.lock
